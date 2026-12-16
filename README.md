@@ -10,6 +10,23 @@ I enjoy understanding how things work behind the scenes and solving problems ste
 - 📚 Continuously learning cloud technologies and best practices
 - 🎯 Looking for **Cloud Engineer internships** and **junior cloud roles** in the UK
 
+
+
+
+## 🚀 Featured Project
+
+**[AWS Cloud Resume Challenge](https://github.com/KarthikRaj1024/cloud-resume-challenge)**
+Serverless CV website with a live visitor counter, built with S3, CloudFront, API Gateway, Lambda (Python) and DynamoDB.
+🌐 [Live website](https://d34pifzl0ymev4.cloudfront.net)
+
+## 🏅 Certifications
+
+
+
+
+- AWS Certified Cloud Practitioner
+
+
 ## 🛠️ Skills
 
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
