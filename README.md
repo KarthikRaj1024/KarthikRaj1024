@@ -26,7 +26,7 @@ I enjoy understanding how things work behind the scenes and solving problems ste
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/karthikraj-devaraj-548226269)
 
-📧 **Email:** karthikkrak1024@gmail.com
+📧 **Email:** karthikkraj1024@gmail.com
 
 
 ---
